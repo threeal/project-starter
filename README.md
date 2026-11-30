@@ -20,7 +20,6 @@ Replace or extend the template files to fit your project:
 
 - **`.github/workflows/`** — Extend or replace the check and release workflows.
 - **`.github/dependabot.yaml`** — Adjust update frequency or add more package ecosystems.
-- **`CLAUDE.md`** — Replace with guidance specific to your project.
 - **`dprint.json`** — Add or remove dprint plugins for your language.
 - **`lefthook.yaml`** — Add more pre-commit checks or other Git hooks.
 - **`LICENSE`** — Replace with your preferred license, or keep the [Unlicense](https://unlicense.org/).
