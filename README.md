@@ -55,3 +55,4 @@ For a more opinionated starting point in a specific stack:
 - **[React Starter](https://github.com/threeal/react-starter)** — React app in TypeScript.
 - **[Rust Starter](https://github.com/threeal/rust-starter)** — Rust library and optional CLI.
 - **[Swift Starter](https://github.com/threeal/swift-starter)** — Swift library and optional CLI.
+- **[SwiftUI Starter](https://github.com/threeal/swiftui-starter)** — SwiftUI app on macOS.
