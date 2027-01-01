@@ -48,6 +48,7 @@ For a more opinionated starting point in a specific stack:
 - **[CMake Starter](https://github.com/threeal/cmake-starter)** — CMake module for other CMake projects to use.
 - **[Composite Action Starter](https://github.com/threeal/composite-action-starter)** — Composite GitHub Action.
 - **[Discord Bot Starter](https://github.com/threeal/discord-bot-starter)** — Discord bot in TypeScript.
+- **[Full-Stack Starter](https://github.com/threeal/full-stack-starter)** — Full-stack app in Rust with a React web frontend.
 - **[Go Starter](https://github.com/threeal/go-starter)** — Go library and optional CLI.
 - **[Kotlin Starter](https://github.com/threeal/kotlin-starter)** — Kotlin library and optional CLI.
 - **[Node.js Starter](https://github.com/threeal/nodejs-starter)** — Node.js library and optional CLI in TypeScript.
